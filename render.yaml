@@ -1,0 +1,44 @@
+services:
+  - type: web
+    name: goalify-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      - key: SPORTSMONK_TOKEN_1
+        value: BOv5nOsPqBSY57yqNc2HpIO8fkIUIOeJUmIV97fjzazmEGKagv4ZmQOZEhwb
+      - key: SPORTSMONK_BEARER
+        value: zL3eLH5vw8d98CdmEdQuGqd5Wyl2isqlsMHNjBPZP2nJT3R6z1NLaXD4tFux
+      - key: THESPORTSDB_API_KEY
+        value: "123"
+      - key: FOOTBALL_DATA_API_KEY
+        value: eb5465774d0a43a89cdc1d2ff8275419
+      - key: API_FOOTBALL_KEY
+        value: 0a52086f1f715c501ff514a367484514
+      - key: ESPN_SOCCER_RSS
+        value: https://www.espn.com/espn/rss/soccer/news
+      - key: ESPN_NCF_RSS
+        value: https://www.espn.com/espn/rss/ncf/news
+      - key: GOALS_RSS
+        value: https://www.101greatgoals.com/feed/
+      - key: NINETY_MIN_RSS
+        value: https://www.90min.com/posts.rss
+      - key: FOURFOURTWO_RSS
+        value: https://www.fourfourtwo.com/feeds.xml
